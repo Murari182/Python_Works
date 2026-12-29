@@ -2,7 +2,7 @@
 
 A comprehensive, technically rigorous, and practical Python learning repository and long-term reference — authored and maintained by **Mukunda**.
 
-Built to take learners from absolute fundamentals all the way to CPython internals, asynchronous programming, databases, testing, modern APIs, data analysis, and end-to-end projects, **every topic notebook follows a consistent 8-part pedagogical blueprint (A–H)**:
+Built to take learners from absolute fundamentals all the way to CPython internals, asynchronous programming, databases, testing, modern APIs, data analysis, and end-to-end projects, **every topic notebook follows a spacious, textbook-style 8-part pedagogical blueprint (A–H)** with a clickable **Contents** section, short readable paragraphs, separated code/output cells, **Visual Understanding** Mermaid diagrams, and spacious **C++17 vs Python** comparison sections where applicable:
 
 - **A. Introduction** — What the concept is, why it matters, where it is used, and learning objectives.
 - **B. Theoretical Explanation** — Definitions, terminology, syntax, rules, and mental models.
@@ -131,176 +131,196 @@ python -m ipykernel install --user --name python-bootcamp --display-name "Python
 
 ---
 
+### Stage 0: Learning Path (C++17 → Python → FastAPI)
+
+This repository is organized into two clear tiers:
+
+- **`Python_Basics/`** — Core Python fundamentals (`1-Python Basics/` through `9-Advance Python Concepts/`, `12-Logging In Python/`, `15-Memory Management/`, `16-Multithreading and Multiprocessing/`, `17-Testing And Code Quality/`, and `Assignments/`). Topic notebooks include **C++17 vs Python** comparisons focused strictly on programming fundamentals (syntax, data structures, functions, OOP, memory/references, iterators, context managers, and type hints).
+- **Top-Level Ecosystem, Web & Projects** — Applied tracks kept outside `Python_Basics/`: `Data_Analysis/`, `Databases/`, `Flask/`, `Streamlit/`, `APIs_And_Web/`, [`FastAPI/`](FastAPI/README.md) (taught independently in pure Python with Swagger UI & Postman, without C++ comparisons), and [`Projects/`](Projects/).
+
+```text
+C++17 Fundamentals → Python_Basics/ (via C++ comparisons) → Advanced Python → FastAPI/ & Projects/
+```
+
+---
+
 ## 8. Complete Topic-Wise Table of Contents
 
-### Module 1 — Python Basics & Execution Model (`1-Python Basics/`)
+### Module 1 — Python Basics & Execution Model (`Python_Basics/1-Python Basics/`)
 | # | Notebook | Key Topics |
 |---|---|---|
-| 1.0 | [1.0-basic.ipynb](1-Python%20Basics/1.0-basic.ipynb) | Syntax, semantics, comments, indentation, line continuation, PEP 8 basics |
-| 1.1 | [1.1-Variables.ipynb](1-Python%20Basics/1.1-Variables.ipynb) | Variables, identifiers, keywords, naming conventions, dynamic typing, `id()` |
-| 1.2 | [1.2-Datatypes.ipynb](1-Python%20Basics/1.2-Datatypes.ipynb) | Built-in types (`int`, `float`, `complex`, `bool`, `str`, `bytes`, `NoneType`), IEEE-754 |
-| 1.3 | [1.3-operators.ipynb](1-Python%20Basics/1.3-operators.ipynb) | Arithmetic, comparison, logical, bitwise, `is`, `in`, walrus `:=`, precedence |
-| 1.4 | [1.4-execution-model-and-cpython.ipynb](1-Python%20Basics/1.4-execution-model-and-cpython.ipynb) | CPython vs PyPy/Jython/MicroPython, source → bytecode → PVM, REPL vs scripts |
-| 1.5 | [1.5-input-output-and-type-conversion.ipynb](1-Python%20Basics/1.5-input-output-and-type-conversion.ipynb) | `print()`, `input()`, f-string mini-language, implicit/explicit type casting |
+| 1.0 | [1.0-basic.ipynb](Python_Basics/1-Python%20Basics/1.0-basic.ipynb) | Syntax, semantics, comments, indentation, line continuation, PEP 8 basics |
+| 1.1 | [1.1-Variables.ipynb](Python_Basics/1-Python%20Basics/1.1-Variables.ipynb) | Variables, identifiers, keywords, naming conventions, dynamic typing, `id()` |
+| 1.2 | [1.2-Datatypes.ipynb](Python_Basics/1-Python%20Basics/1.2-Datatypes.ipynb) | Built-in types (`int`, `float`, `complex`, `bool`, `str`, `bytes`, `NoneType`), IEEE-754 |
+| 1.3 | [1.3-operators.ipynb](Python_Basics/1-Python%20Basics/1.3-operators.ipynb) | Arithmetic, comparison, logical, bitwise, `is`, `in`, walrus `:=`, precedence |
+| 1.4 | [1.4-execution-model-and-cpython.ipynb](Python_Basics/1-Python%20Basics/1.4-execution-model-and-cpython.ipynb) | CPython vs PyPy/Jython/MicroPython, source → bytecode → PVM, REPL vs scripts |
+| 1.5 | [1.5-input-output-and-type-conversion.ipynb](Python_Basics/1-Python%20Basics/1.5-input-output-and-type-conversion.ipynb) | `print()`, `input()`, f-string mini-language, implicit/explicit type casting |
 
-Supporting script: [`1-Python Basics/test.py`](1-Python%20Basics/test.py)
+Supporting script: [`Python_Basics/1-Python Basics/test.py`](Python_Basics/1-Python%20Basics/test.py)
 
-### Module 2 — Control Flow & Pattern Programming (`2-Control Flow/`)
+### Module 2 — Control Flow & Pattern Programming (`Python_Basics/2-Control Flow/`)
 | # | Notebook | Key Topics |
 |---|---|---|
-| 2.1 | [Conditionalstatements.ipynb](2-Control%20Flow/Conditionalstatements.ipynb) | `if`/`elif`/`else`, nested conditionals, truthiness, ternary, short-circuiting |
-| 2.2 | [Loops.ipynb](2-Control%20Flow/Loops.ipynb) | `for`, `while`, `range()`, nested loops, `break`/`continue`/`pass`, `for...else` |
-| 2.3 | [2.3-pattern-programming.ipynb](2-Control%20Flow/2.3-pattern-programming.ipynb) | Triangles, pyramids, diamonds, hollow shapes, Floyd's/Pascal's, alphabet patterns |
+| 2.1 | [Conditionalstatements.ipynb](Python_Basics/2-Control%20Flow/Conditionalstatements.ipynb) | `if`/`elif`/`else`, nested conditionals, truthiness, ternary, short-circuiting |
+| 2.2 | [Loops.ipynb](Python_Basics/2-Control%20Flow/Loops.ipynb) | `for`, `while`, `range()`, nested loops, `break`/`continue`/`pass`, `for...else` |
+| 2.3 | [2.3-pattern-programming.ipynb](Python_Basics/2-Control%20Flow/2.3-pattern-programming.ipynb) | Triangles, pyramids, diamonds, hollow shapes, Floyd's/Pascal's, alphabet patterns |
 
-### Module 3 — Data Structures (`3-Data Structures/`)
+### Module 3 — Data Structures (`Python_Basics/3-Data Structures/`)
 | # | Notebook | Key Topics |
 |---|---|---|
-| 3.0 | [3.0-Strings.ipynb](3-Data%20Structures/3.0-Strings.ipynb) | Strings, Unicode/UTF-8, slicing, methods, formatting, interning, `join` vs `+=` |
-| 3.1 | [3.1-Lists.ipynb](3-Data%20Structures/3.1-Lists.ipynb) | Lists, methods, slicing, Timsort stability, dynamic array growth |
-| 3.1.1 | [3.1.1-ListExamples.ipynb](3-Data%20Structures/3.1.1-ListExamples.ipynb) | Real-world list workflows: To-Do, Grades, Inventory, Feedback, Sliding Window |
-| 3.2 | [3.2-Tuples.ipynb](3-Data%20Structures/3.2-Tuples.ipynb) | Tuples, packing/unpacking, immutability nuances, `namedtuple` |
-| 3.3 | [3.3-Sets.ipynb](3-Data%20Structures/3.3-Sets.ipynb) | `set`, `frozenset`, hashability, set algebra, O(1) lookup internals |
-| 3.4 | [3.4-Dictionaries.ipynb](3-Data%20Structures/3.4-Dictionaries.ipynb) | Dicts, insertion order, views, `|`/`|=`, `setdefault`, hash tables, nesting |
-| 3.5 | [3.5-comprehensions-unpacking-and-nested.ipynb](3-Data%20Structures/3.5-comprehensions-unpacking-and-nested.ipynb) | List/dict/set comprehensions, genexps, starred unpacking, nested data |
-| 3.6 | [3.6-mutability-copying-and-iterables.ipynb](3-Data%20Structures/3.6-mutability-copying-and-iterables.ipynb) | Mutability, aliasing, `copy` vs `deepcopy`, iterables vs iterators |
+| 3.0 | [3.0-Strings.ipynb](Python_Basics/3-Data%20Structures/3.0-Strings.ipynb) | Strings, Unicode/UTF-8, slicing, methods, formatting, interning, `join` vs `+=` |
+| 3.1 | [3.1-Lists.ipynb](Python_Basics/3-Data%20Structures/3.1-Lists.ipynb) | Lists, methods, slicing, Timsort stability, dynamic array growth |
+| 3.1.1 | [3.1.1-ListExamples.ipynb](Python_Basics/3-Data%20Structures/3.1.1-ListExamples.ipynb) | Real-world list workflows: To-Do, Grades, Inventory, Feedback, Sliding Window |
+| 3.2 | [3.2-Tuples.ipynb](Python_Basics/3-Data%20Structures/3.2-Tuples.ipynb) | Tuples, packing/unpacking, immutability nuances, `namedtuple` |
+| 3.3 | [3.3-Sets.ipynb](Python_Basics/3-Data%20Structures/3.3-Sets.ipynb) | `set`, `frozenset`, hashability, set algebra, O(1) lookup internals |
+| 3.4 | [3.4-Dictionaries.ipynb](Python_Basics/3-Data%20Structures/3.4-Dictionaries.ipynb) | Dicts, insertion order, views, `|`/`|=`, `setdefault`, hash tables, nesting |
+| 3.5 | [3.5-comprehensions-unpacking-and-nested.ipynb](Python_Basics/3-Data%20Structures/3.5-comprehensions-unpacking-and-nested.ipynb) | List/dict/set comprehensions, genexps, starred unpacking, nested data |
+| 3.6 | [3.6-mutability-copying-and-iterables.ipynb](Python_Basics/3-Data%20Structures/3.6-mutability-copying-and-iterables.ipynb) | Mutability, aliasing, `copy` vs `deepcopy`, iterables vs iterators |
 
-### Module 4 — Functions & Functional Programming (`4-Functions/`)
+### Module 4 — Functions & Functional Programming (`Python_Basics/4-Functions/`)
 | # | Notebook | Key Topics |
 |---|---|---|
-| 4.1 | [4.1-functions.ipynb](4-Functions/4.1-functions.ipynb) | Parameters, `/`, `*`, defaults, `*args`/`**kwargs`, returns, docstrings |
-| 4.2 | [4.2-examplesfunctions.ipynb](4-Functions/4.2-examplesfunctions.ipynb) | 7 real-world examples: temp, passwords, cart, palindrome, factorial, word count, email |
-| 4.3 | [4.3-Lambda.ipynb](4-Functions/4.3-Lambda.ipynb) | Lambda expressions, sorting keys, callbacks, late-binding pitfalls |
-| 4.4 | [4.4-Mapsfunction.ipynb](4-Functions/4.4-Mapsfunction.ipynb) | `map()`, laziness, multi-iterable mapping, vs comprehensions |
-| 4.5 | [4.5-filterfunction.ipynb](4-Functions/4.5-filterfunction.ipynb) | `filter()`, truthiness predicate, chaining, vs comprehensions |
-| 4.6 | [4.6-scope-legb-and-closures.ipynb](4-Functions/4.6-scope-legb-and-closures.ipynb) | Namespaces, LEGB, `global`/`nonlocal`, closures, cell objects, HOFs |
-| 4.7 | [4.7-recursion.ipynb](4-Functions/4.7-recursion.ipynb) | Call stack, recursion limit, memoization/`lru_cache`, divide-and-conquer |
-| 4.8 | [4.8-builtin-functional-tools.ipynb](4-Functions/4.8-builtin-functional-tools.ipynb) | `zip(strict=True)`, `enumerate`, `sorted`, `reversed`, `any`/`all`, `reduce` |
+| 4.1 | [4.1-functions.ipynb](Python_Basics/4-Functions/4.1-functions.ipynb) | Parameters, `/`, `*`, defaults, `*args`/`**kwargs`, returns, docstrings |
+| 4.2 | [4.2-examplesfunctions.ipynb](Python_Basics/4-Functions/4.2-examplesfunctions.ipynb) | 7 real-world examples: temp, passwords, cart, palindrome, factorial, word count, email |
+| 4.3 | [4.3-Lambda.ipynb](Python_Basics/4-Functions/4.3-Lambda.ipynb) | Lambda expressions, sorting keys, callbacks, late-binding pitfalls |
+| 4.4 | [4.4-Mapsfunction.ipynb](Python_Basics/4-Functions/4.4-Mapsfunction.ipynb) | `map()`, laziness, multi-iterable mapping, vs comprehensions |
+| 4.5 | [4.5-filterfunction.ipynb](Python_Basics/4-Functions/4.5-filterfunction.ipynb) | `filter()`, truthiness predicate, chaining, vs comprehensions |
+| 4.6 | [4.6-scope-legb-and-closures.ipynb](Python_Basics/4-Functions/4.6-scope-legb-and-closures.ipynb) | Namespaces, LEGB, `global`/`nonlocal`, closures, cell objects, HOFs |
+| 4.7 | [4.7-recursion.ipynb](Python_Basics/4-Functions/4.7-recursion.ipynb) | Call stack, recursion limit, memoization/`lru_cache`, divide-and-conquer |
+| 4.8 | [4.8-builtin-functional-tools.ipynb](Python_Basics/4-Functions/4.8-builtin-functional-tools.ipynb) | `zip(strict=True)`, `enumerate`, `sorted`, `reversed`, `any`/`all`, `reduce` |
 
-> **Related Advanced Topics:** Generators (`yield`/`yield from`) and Decorators live in Module 9 — see [9.2-Generators.ipynb](9-Advance%20Python%20Concepts/9.2-Generators.ipynb) and [9.3-Decorators.ipynb](9-Advance%20Python%20Concepts/9.3-Decorators.ipynb).
+> **Related Advanced Topics:** Generators (`yield`/`yield from`) and Decorators live in Module 9 — see [9.2-Generators.ipynb](Python_Basics/9-Advance%20Python%20Concepts/9.2-Generators.ipynb) and [9.3-Decorators.ipynb](Python_Basics/9-Advance%20Python%20Concepts/9.3-Decorators.ipynb).
 
-### Module 5 — Modules, Packages & Environments (`5-Modules/`)
+### Module 5 — Modules, Packages & Environments (`Python_Basics/5-Modules/`)
 | # | Notebook | Key Topics |
 |---|---|---|
-| 5.1 | [5.1-import.ipynb](5-Modules/5.1-import.ipynb) | Imports, `sys.modules`, `importlib`, packages, `__init__.py`, `__all__`, PEP 420 |
-| 5.2 | [5.2-Standardlibrary.ipynb](5-Modules/5.2-Standardlibrary.ipynb) | `math`, `statistics`, `random`, `secrets`, `datetime`/`zoneinfo`, `json`, `csv`, `re` |
-| 5.3 | [5.3-packages-search-path-and-environments.ipynb](5-Modules/5.3-packages-search-path-and-environments.ipynb) | `sys.path`, `PYTHONPATH`, `venv`, `conda`, `pip`, `requirements.txt`, `pyproject.toml` |
+| 5.1 | [5.1-import.ipynb](Python_Basics/5-Modules/5.1-import.ipynb) | Imports, `sys.modules`, `importlib`, packages, `__init__.py`, `__all__`, PEP 420 |
+| 5.2 | [5.2-Standardlibrary.ipynb](Python_Basics/5-Modules/5.2-Standardlibrary.ipynb) | `math`, `statistics`, `random`, `secrets`, `datetime`/`zoneinfo`, `json`, `csv`, `re` |
+| 5.3 | [5.3-packages-search-path-and-environments.ipynb](Python_Basics/5-Modules/5.3-packages-search-path-and-environments.ipynb) | `sys.path`, `PYTHONPATH`, `venv`, `conda`, `pip`, `requirements.txt`, `pyproject.toml` |
 
-Supporting package: [`5-Modules/package/`](5-Modules/package/) and [`5-Modules/test.py`](5-Modules/test.py)
+Supporting package: [`Python_Basics/5-Modules/package/`](Python_Basics/5-Modules/package/) and [`Python_Basics/5-Modules/test.py`](Python_Basics/5-Modules/test.py)
 
-### Module 6 — File Handling & Serialization (`6-File Handling/`)
+### Module 6 — File Handling & Serialization (`Python_Basics/6-File Handling/`)
 | # | Notebook | Key Topics |
 |---|---|---|
-| 6.1 | [6.1-fileoperation.ipynb](6-File%20Handling/6.1-fileoperation.ipynb) | File modes, text vs binary, encodings, `seek`/`tell`, `with`, atomic writes |
-| 6.2 | [6.2-filepath.ipynb](6-File%20Handling/6.2-filepath.ipynb) | `pathlib.Path`, `os`, `shutil`, `Path.walk` (3.12+), `tempfile`, traversal safety |
-| 6.3 | [6.3-structured-files-csv-json-pickle.ipynb](6-File%20Handling/6.3-structured-files-csv-json-pickle.ipynb) | `csv` (`DictReader`/`DictWriter`), `json` custom hooks/JSONL, `pickle` security |
+| 6.1 | [6.1-fileoperation.ipynb](Python_Basics/6-File%20Handling/6.1-fileoperation.ipynb) | File modes, text vs binary, encodings, `seek`/`tell`, `with`, atomic writes |
+| 6.2 | [6.2-filepath.ipynb](Python_Basics/6-File%20Handling/6.2-filepath.ipynb) | `pathlib.Path`, `os`, `shutil`, `Path.walk` (3.12+), `tempfile`, traversal safety |
+| 6.3 | [6.3-structured-files-csv-json-pickle.ipynb](Python_Basics/6-File%20Handling/6.3-structured-files-csv-json-pickle.ipynb) | `csv` (`DictReader`/`DictWriter`), `json` custom hooks/JSONL, `pickle` security |
 
-### Module 7 — Exception Handling (`7-Exception Handling/`)
+### Module 7 — Exception Handling (`Python_Basics/7-Exception Handling/`)
 | # | Notebook | Key Topics |
 |---|---|---|
-| 7.1 | [7.1-exception.ipynb](7-Exception%20Handling/7.1-exception.ipynb) | Errors vs exceptions, `try`/`except`/`else`/`finally`, hierarchy, `raise`, EAFP/LBYL |
-| 7.2 | [7.2-custom-exceptions-and-chaining.ipynb](7-Exception%20Handling/7.2-custom-exceptions-and-chaining.ipynb) | Custom hierarchies, `raise ... from`, `add_note()`, `ExceptionGroup`/`except*`, `warnings` |
+| 7.1 | [7.1-exception.ipynb](Python_Basics/7-Exception%20Handling/7.1-exception.ipynb) | Errors vs exceptions, `try`/`except`/`else`/`finally`, hierarchy, `raise`, EAFP/LBYL |
+| 7.2 | [7.2-custom-exceptions-and-chaining.ipynb](Python_Basics/7-Exception%20Handling/7.2-custom-exceptions-and-chaining.ipynb) | Custom hierarchies, `raise ... from`, `add_note()`, `ExceptionGroup`/`except*`, `warnings` |
 
-### Module 8 — Object-Oriented Programming (`8-Class And Objects/`)
+### Module 8 — Object-Oriented Programming (`Python_Basics/8-Class And Objects/`)
 | # | Notebook | Key Topics |
 |---|---|---|
-| 8.1 | [8.1-oops.ipynb](8-Class%20And%20Objects/8.1-oops.ipynb) | Classes, objects, `__new__`/`__init__`, instance/class vars, class/static methods |
-| 8.2 | [8.2-inheritance.ipynb](8-Class%20And%20Objects/8.2-inheritance.ipynb) | Single/multiple inheritance, diamond problem, C3 MRO, `super()`, mixins |
-| 8.3 | [8.3-Polymorphism.ipynb](8-Class%20And%20Objects/8.3-Polymorphism.ipynb) | Duck typing, overriding, ABC polymorphism, `functools.singledispatch` |
-| 8.4 | [8.4-Encapsulation.ipynb](8-Class%20And%20Objects/8.4-Encapsulation.ipynb) | Public/protected/private, name mangling, `@property` getters/setters/deleters |
-| 8.5 | [8.5-Abstraction.ipynb](8-Class%20And%20Objects/8.5-Abstraction.ipynb) | `abc.ABC`, `@abstractmethod`, template method, ABCs vs `Protocol` |
-| 8.6 | [8.6-magicmethods.ipynb](8-Class%20And%20Objects/8.6-magicmethods.ipynb) | `__repr__`/`__str__`, container dunders, `__call__`, `__eq__`/`__hash__`, `__enter__` |
-| 8.7 | [8.7-OperatorOverloading.ipynb](8-Class%20And%20Objects/8.7-OperatorOverloading.ipynb) | Arithmetic, reflected, in-place, rich comparisons, `total_ordering`, `NotImplemented` |
-| 8.8 | [8.8-composition-dataclasses-and-solid.ipynb](8-Class%20And%20Objects/8.8-composition-dataclasses-and-solid.ipynb) | Composition vs aggregation, `@dataclass`, `NamedTuple`, all 5 SOLID principles |
+| 8.1 | [8.1-oops.ipynb](Python_Basics/8-Class%20And%20Objects/8.1-oops.ipynb) | Classes, objects, `__new__`/`__init__`, instance/class vars, class/static methods |
+| 8.2 | [8.2-inheritance.ipynb](Python_Basics/8-Class%20And%20Objects/8.2-inheritance.ipynb) | Single/multiple inheritance, diamond problem, C3 MRO, `super()`, mixins |
+| 8.3 | [8.3-Polymorphism.ipynb](Python_Basics/8-Class%20And%20Objects/8.3-Polymorphism.ipynb) | Duck typing, overriding, ABC polymorphism, `functools.singledispatch` |
+| 8.4 | [8.4-Encapsulation.ipynb](Python_Basics/8-Class%20And%20Objects/8.4-Encapsulation.ipynb) | Public/protected/private, name mangling, `@property` getters/setters/deleters |
+| 8.5 | [8.5-Abstraction.ipynb](Python_Basics/8-Class%20And%20Objects/8.5-Abstraction.ipynb) | `abc.ABC`, `@abstractmethod`, template method, ABCs vs `Protocol` |
+| 8.6 | [8.6-magicmethods.ipynb](Python_Basics/8-Class%20And%20Objects/8.6-magicmethods.ipynb) | `__repr__`/`__str__`, container dunders, `__call__`, `__eq__`/`__hash__`, `__enter__` |
+| 8.7 | [8.7-OperatorOverloading.ipynb](Python_Basics/8-Class%20And%20Objects/8.7-OperatorOverloading.ipynb) | Arithmetic, reflected, in-place, rich comparisons, `total_ordering`, `NotImplemented` |
+| 8.8 | [8.8-composition-dataclasses-and-solid.ipynb](Python_Basics/8-Class%20And%20Objects/8.8-composition-dataclasses-and-solid.ipynb) | Composition vs aggregation, `@dataclass`, `NamedTuple`, all 5 SOLID principles |
 
-### Module 9 — Advanced Python Concepts (`9-Advance Python Concepts/`)
+### Module 9 — Advanced Python Concepts (`Python_Basics/9-Advance Python Concepts/`)
 | # | Notebook | Key Topics |
 |---|---|---|
-| 9.1 | [9.1-Iterators.ipynb](9-Advance%20Python%20Concepts/9.1-Iterators.ipynb) | Iteration protocol, `__iter__`/`__next__`, sentinel `iter()`, custom iterators |
-| 9.2 | [9.2-Generators.ipynb](9-Advance%20Python%20Concepts/9.2-Generators.ipynb) | `yield`, `yield from`, `.send()`/`.throw()`/`.close()`, streaming pipelines |
-| 9.3 | [9.3-Decorators.ipynb](9-Advance%20Python%20Concepts/9.3-Decorators.ipynb) | `@wraps`, parameterized & class decorators, stacking, caching/retry/timing |
-| 9.4 | [9.4-context-managers.ipynb](9-Advance%20Python%20Concepts/9.4-context-managers.ipynb) | `__enter__`/`__exit__`, `@contextmanager`, `ExitStack`, `suppress`, `redirect_stdout` |
-| 9.5 | [9.5-descriptors-and-metaclasses.ipynb](9-Advance%20Python%20Concepts/9.5-descriptors-and-metaclasses.ipynb) | Descriptor protocol, data vs non-data, `type()`, `__init_subclass__`, metaclasses |
-| 9.6 | [9.6-type-hints-generics-and-protocols.ipynb](9-Advance%20Python%20Concepts/9.6-type-hints-generics-and-protocols.ipynb) | Unions, `TypedDict`, `Literal`, `TypeVar`, PEP 695 generics (3.12+), `Protocol` |
-| 9.7 | [9.7-pattern-matching-and-regex.ipynb](9-Advance%20Python%20Concepts/9.7-pattern-matching-and-regex.ipynb) | Structural pattern matching (`match`/`case` 3.10+), `re` module, ReDoS safety |
-| 9.8 | [9.8-collections-itertools-functools-enums.ipynb](9-Advance%20Python%20Concepts/9.8-collections-itertools-functools-enums.ipynb) | `collections`, `itertools`, `functools`, `operator`, `enum` (`StrEnum`, `Flag`) |
+| 9.1 | [9.1-Iterators.ipynb](Python_Basics/9-Advance%20Python%20Concepts/9.1-Iterators.ipynb) | Iteration protocol, `__iter__`/`__next__`, sentinel `iter()`, custom iterators |
+| 9.2 | [9.2-Generators.ipynb](Python_Basics/9-Advance%20Python%20Concepts/9.2-Generators.ipynb) | `yield`, `yield from`, `.send()`/`.throw()`/`.close()`, streaming pipelines |
+| 9.3 | [9.3-Decorators.ipynb](Python_Basics/9-Advance%20Python%20Concepts/9.3-Decorators.ipynb) | `@wraps`, parameterized & class decorators, stacking, caching/retry/timing |
+| 9.4 | [9.4-context-managers.ipynb](Python_Basics/9-Advance%20Python%20Concepts/9.4-context-managers.ipynb) | `__enter__`/`__exit__`, `@contextmanager`, `ExitStack`, `suppress`, `redirect_stdout` |
+| 9.5 | [9.5-descriptors-and-metaclasses.ipynb](Python_Basics/9-Advance%20Python%20Concepts/9.5-descriptors-and-metaclasses.ipynb) | Descriptor protocol, data vs non-data, `type()`, `__init_subclass__`, metaclasses |
+| 9.6 | [9.6-type-hints-generics-and-protocols.ipynb](Python_Basics/9-Advance%20Python%20Concepts/9.6-type-hints-generics-and-protocols.ipynb) | Unions, `TypedDict`, `Literal`, `TypeVar`, PEP 695 generics (3.12+), `Protocol` |
+| 9.7 | [9.7-pattern-matching-and-regex.ipynb](Python_Basics/9-Advance%20Python%20Concepts/9.7-pattern-matching-and-regex.ipynb) | Structural pattern matching (`match`/`case` 3.10+), `re` module, ReDoS safety |
+| 9.8 | [9.8-collections-itertools-functools-enums.ipynb](Python_Basics/9-Advance%20Python%20Concepts/9.8-collections-itertools-functools-enums.ipynb) | `collections` (`deque`), `heapq`, `itertools`, `functools`, `operator`, `enum` |
 
-### Module 10 — Data Analysis & Visualization (`10-Data Analysis With Python/`)
+### Module 12 — Logging In Python (`Python_Basics/12-Logging In Python/`)
+| # | Notebook | Key Topics |
+|---|---|---|
+| 12.1 | [12.1-logging.ipynb](Python_Basics/12-Logging%20In%20Python/12.1-logging.ipynb) | Levels, handlers, rotation, formatters, JSON logging, lazy `%s`, PII safety |
+| 12.2 | [12.2-multiplelogger.ipynb](Python_Basics/12-Logging%20In%20Python/12.2-multiplelogger.ipynb) | Logger hierarchy, propagation, filters, `dictConfig`, production setup |
+
+Supporting scripts: [`Python_Basics/12-Logging In Python/app.py`](Python_Basics/12-Logging%20In%20Python/app.py), [`Python_Basics/12-Logging In Python/logs/logger.py`](Python_Basics/12-Logging%20In%20Python/logs/logger.py)
+
+### Module 15 — Memory Management & Python Internals (`Python_Basics/15-Memory Management/`)
+| # | Notebook | Key Topics |
+|---|---|---|
+| 15.1 | [memory_manage.ipynb](Python_Basics/15-Memory%20Management/memory_manage.ipynb) | `pymalloc`, stack vs heap, refcounting, cyclic GC, `weakref`, `tracemalloc` |
+| 15.2 | [15.2-python-internals-and-gil.ipynb](Python_Basics/15-Memory%20Management/15.2-python-internals-and-gil.ipynb) | `tokenize` → `ast` → `dis` → PVM, `PyObject`, GIL & free-threading, `__slots__`, interning |
+
+### Module 16 — Concurrency & Async Python (`Python_Basics/16-Multithreading and Multiprocessing/`)
+| # | Notebook | Key Topics |
+|---|---|---|
+| 16.1 | [16.1-threading-and-synchronization.ipynb](Python_Basics/16-Multithreading%20and%20Multiprocessing/16.1-threading-and-synchronization.ipynb) | Threads, race conditions, `Lock`/`RLock`/`Semaphore`/`Event`/`Condition`, `ThreadPoolExecutor` |
+| 16.2 | [16.2-multiprocessing-and-futures.ipynb](Python_Basics/16-Multithreading%20and%20Multiprocessing/16.2-multiprocessing-and-futures.ipynb) | `spawn`/`fork`/`forkserver`, IPC `Queue`/`Pipe`, `SharedMemory`, `ProcessPoolExecutor` |
+| 16.3 | [16.3-asyncio-and-async-python.ipynb](Python_Basics/16-Multithreading%20and%20Multiprocessing/16.3-asyncio-and-async-python.ipynb) | Event loop, `async`/`await`, `TaskGroup`, cancellation, timeouts, async context managers & generators |
+
+Supporting scripts: [`multi_threading.py`](Python_Basics/16-Multithreading%20and%20Multiprocessing/multi_threading.py), [`multi_processing.py`](Python_Basics/16-Multithreading%20and%20Multiprocessing/multi_processing.py), [`advance_multi_threading.py`](Python_Basics/16-Multithreading%20and%20Multiprocessing/advance_multi_threading.py), [`advance_multi_processing.py`](Python_Basics/16-Multithreading%20and%20Multiprocessing/advance_multi_processing.py), [`factorial_multi_processing.py`](Python_Basics/16-Multithreading%20and%20Multiprocessing/factorial_multi_processing.py), [`webscrapping_multi_threading.py`](Python_Basics/16-Multithreading%20and%20Multiprocessing/webscrapping_multi_threading.py)
+
+### Module 17 — Testing & Code Quality (`Python_Basics/17-Testing And Code Quality/`)
+| # | Notebook | Key Topics |
+|---|---|---|
+| 17.1 | [17.1-unittest-and-pytest.ipynb](Python_Basics/17-Testing%20And%20Code%20Quality/17.1-unittest-and-pytest.ipynb) | `unittest`, `unittest.mock`, `pytest` fixtures, `parametrize`, `tmp_path`, TDD *(pytest optional)* |
+| 17.2 | [17.2-debugging-typing-and-code-quality.ipynb](Python_Basics/17-Testing%20And%20Code%20Quality/17.2-debugging-typing-and-code-quality.ipynb) | `pdb`/`breakpoint()`, `traceback`, `doctest`, PEP 8, Ruff, `mypy`, docstrings, CI |
+
+### Assignments (`Python_Basics/Assignments/`)
+| Module | Questions | Solutions |
+|---|---|---|
+| Python Basics | [assignment_question.ipynb](Python_Basics/Assignments/1-Python-Basics/assignment_question.ipynb) | [assignment_solution.ipynb](Python_Basics/Assignments/1-Python-Basics/assignment_solution.ipynb) |
+| Control Flow | [assignments.ipynb](Python_Basics/Assignments/2-Control_Flow/assignments.ipynb) | [assignment_solutions.ipynb](Python_Basics/Assignments/2-Control_Flow/assignment_solutions.ipynb) |
+
+---
+
+### Top-Level Ecosystem, Web & Projects (Outside `Python_Basics/`)
+
+### Data Analysis & Visualization (`Data_Analysis/`)
 > Requires: `pip install numpy pandas matplotlib seaborn openpyxl lxml html5lib`
 
 | # | Notebook | Key Topics |
 |---|---|---|
-| 10.1 | [10.1-numpy.ipynb](10-Data%20Analysis%20With%20Python/10.1-numpy.ipynb) | ndarrays, broadcasting, vectorization, ufuncs, `linalg`, `default_rng`, views/copies |
-| 10.2 | [10.2-pandas.ipynb](10-Data%20Analysis%20With%20Python/10.2-pandas.ipynb) | Series, DataFrame, `loc`/`iloc`, Copy-on-Write, nullable/Arrow dtypes |
-| 10.3 | [10.3-datamanipulation.ipynb](10-Data%20Analysis%20With%20Python/10.3-datamanipulation.ipynb) | Missing values, `groupby`/`agg`/`transform`, `merge`, `pivot_table`, `melt`, time series |
-| 10.4 | [10.4-readdata.ipynb](10-Data%20Analysis%20With%20Python/10.4-readdata.ipynb) | CSV, JSON, Excel, HTML tables, SQLite, Pickle vs Parquet/Feather |
-| 10.5 | [10.5-matplotlib.ipynb](10-Data%20Analysis%20With%20Python/10.5-matplotlib.ipynb) | OO `fig, ax` API, chart types, `subplot_mosaic`, palettes, high-DPI export |
-| 10.6 | [10.6-seaborn.ipynb](10-Data%20Analysis%20With%20Python/10.6-seaborn.ipynb) | Statistical plots, figure vs axes-level API, heatmaps, pairplots, themes |
+| 1 | [10.1-numpy.ipynb](Data_Analysis/10.1-numpy.ipynb) | ndarrays, broadcasting, vectorization, ufuncs, `linalg`, `default_rng`, views/copies |
+| 2 | [10.2-pandas.ipynb](Data_Analysis/10.2-pandas.ipynb) | Series, DataFrame, `loc`/`iloc`, Copy-on-Write, nullable/Arrow dtypes |
+| 3 | [10.3-datamanipulation.ipynb](Data_Analysis/10.3-datamanipulation.ipynb) | Missing values, `groupby`/`agg`/`transform`, `merge`, `pivot_table`, `melt`, time series |
+| 4 | [10.4-readdata.ipynb](Data_Analysis/10.4-readdata.ipynb) | CSV, JSON, Excel, HTML tables, SQLite, Pickle vs Parquet/Feather |
+| 5 | [10.5-matplotlib.ipynb](Data_Analysis/10.5-matplotlib.ipynb) | OO `fig, ax` API, chart types, `subplot_mosaic`, palettes, high-DPI export |
+| 6 | [10.6-seaborn.ipynb](Data_Analysis/10.6-seaborn.ipynb) | Statistical plots, figure vs axes-level API, heatmaps, pairplots, themes |
 
-### Module 11 — Working With Databases (`11-Working With Databases/`)
+### Working With Databases (`Databases/`)
 | # | Notebook | Key Topics |
 |---|---|---|
-| 11.1 | [11.1-sqlite.ipynb](11-Working%20With%20Databases/11.1-sqlite.ipynb) | RDBMS/ACID, SQLite CRUD, parameterized queries, SQLi prevention, indexes, transactions |
-| 11.2 | [11.2-mysql-and-sqlalchemy-orm.ipynb](11-Working%20With%20Databases/11.2-mysql-and-sqlalchemy-orm.ipynb) | MySQL connectivity, pooling, env vars, ORM concepts, SQLAlchemy 2.0, N+1, Alembic *(requires `SQLAlchemy` / MySQL driver)* |
+| 1 | [11.1-sqlite.ipynb](Databases/11.1-sqlite.ipynb) | RDBMS/ACID, SQLite CRUD, parameterized queries, SQLi prevention, indexes, transactions |
+| 2 | [11.2-mysql-and-sqlalchemy-orm.ipynb](Databases/11.2-mysql-and-sqlalchemy-orm.ipynb) | MySQL connectivity, pooling, env vars, ORM concepts, SQLAlchemy 2.0, N+1, Alembic *(requires `SQLAlchemy` / MySQL driver)* |
 
-### Module 12 — Logging In Python (`12-Logging In Python/`)
-| # | Notebook | Key Topics |
-|---|---|---|
-| 12.1 | [12.1-logging.ipynb](12-Logging%20In%20Python/12.1-logging.ipynb) | Levels, handlers, rotation, formatters, JSON logging, lazy `%s`, PII safety |
-| 12.2 | [12.2-multiplelogger.ipynb](12-Logging%20In%20Python/12.2-multiplelogger.ipynb) | Logger hierarchy, propagation, filters, `dictConfig`, production setup |
-
-Supporting scripts: [`12-Logging In Python/app.py`](12-Logging%20In%20Python/app.py), [`12-Logging In Python/logs/logger.py`](12-Logging%20In%20Python/logs/logger.py)
-
-### Module 13 — Flask Web Applications (`13-Flask/`)
+### Flask Web Applications (`Flask/`)
 > Requires: `pip install Flask`
 
 | # | Notebook | Key Topics |
 |---|---|---|
-| 13.1 | [13.1-flask-web-apps.ipynb](13-Flask/13.1-flask-web-apps.ipynb) | WSGI, routing, HTTP verbs, Jinja2 & XSS safety, REST APIs, blueprints, code audit |
+| 1 | [13.1-flask-web-apps.ipynb](Flask/13.1-flask-web-apps.ipynb) | WSGI, routing, HTTP verbs, Jinja2 & XSS safety, REST APIs, blueprints, code audit |
 
-Supporting app files: [`13-Flask/flask/app.py`](13-Flask/flask/app.py), [`main.py`](13-Flask/flask/main.py), [`getpost.py`](13-Flask/flask/getpost.py), [`jinja.py`](13-Flask/flask/jinja.py), [`api.py`](13-Flask/flask/api.py)
+Supporting app files: [`Flask/flask/app.py`](Flask/flask/app.py), [`main.py`](Flask/flask/main.py), [`getpost.py`](Flask/flask/getpost.py), [`jinja.py`](Flask/flask/jinja.py), [`api.py`](Flask/flask/api.py)
 
-### Module 14 — Streamlit Data Apps (`14-Streamlit/`)
+### Streamlit Data Apps (`Streamlit/`)
 > Requires: `pip install streamlit pandas numpy scikit-learn`
 
 | # | Notebook | Key Topics |
 |---|---|---|
-| 14.1 | [streamlit.ipynb](14-Streamlit/streamlit.ipynb) | Rerun model, widgets, layouts, `@st.cache_data`/`cache_resource`, `session_state` |
+| 1 | [streamlit.ipynb](Streamlit/streamlit.ipynb) | Rerun model, widgets, layouts, `@st.cache_data`/`cache_resource`, `session_state` |
 
-Supporting app files: [`14-Streamlit/app.py`](14-Streamlit/app.py), [`widgets.py`](14-Streamlit/widgets.py), [`classification.py`](14-Streamlit/classification.py)
+Supporting app files: [`Streamlit/app.py`](Streamlit/app.py), [`widgets.py`](Streamlit/widgets.py), [`classification.py`](Streamlit/classification.py)
 
-### Module 15 — Memory Management & Python Internals (`15-Memory Management/`)
+### APIs & Web Ecosystem (`APIs_And_Web/`)
 | # | Notebook | Key Topics |
 |---|---|---|
-| 15.1 | [memory_manage.ipynb](15-Memory%20Management/memory_manage.ipynb) | `pymalloc`, stack vs heap, refcounting, cyclic GC, `weakref`, `tracemalloc` |
-| 15.2 | [15.2-python-internals-and-gil.ipynb](15-Memory%20Management/15.2-python-internals-and-gil.ipynb) | `tokenize` → `ast` → `dis` → PVM, `PyObject`, GIL & free-threading, `__slots__`, interning |
+| 1 | [18.1-requests-json-apis-and-env.ipynb](APIs_And_Web/18.1-requests-json-apis-and-env.ipynb) | HTTP, `requests` sessions/retries/timeouts, JSON APIs, auth, `.env` & secrets |
+| 2 | [18.2-beautifulsoup-web-scraping.ipynb](APIs_And_Web/18.2-beautifulsoup-web-scraping.ipynb) | HTML DOM, CSS selectors, `robots.txt` & ethics, `BeautifulSoup`, stdlib `html.parser` |
+| 3 | [18.3-fastapi-and-pydantic.ipynb](APIs_And_Web/18.3-fastapi-and-pydantic.ipynb) | Pydantic v2 validation, FastAPI routes, DI (`Depends`), OpenAPI, `TestClient` |
 
-### Module 16 — Concurrency & Async Python (`16-Multithreading and Multiprocessing/`)
-| # | Notebook | Key Topics |
-|---|---|---|
-| 16.1 | [16.1-threading-and-synchronization.ipynb](16-Multithreading%20and%20Multiprocessing/16.1-threading-and-synchronization.ipynb) | Threads, race conditions, `Lock`/`RLock`/`Semaphore`/`Event`/`Condition`, `ThreadPoolExecutor` |
-| 16.2 | [16.2-multiprocessing-and-futures.ipynb](16-Multithreading%20and%20Multiprocessing/16.2-multiprocessing-and-futures.ipynb) | `spawn`/`fork`/`forkserver`, IPC `Queue`/`Pipe`, `SharedMemory`, `ProcessPoolExecutor` |
-| 16.3 | [16.3-asyncio-and-async-python.ipynb](16-Multithreading%20and%20Multiprocessing/16.3-asyncio-and-async-python.ipynb) | Event loop, `async`/`await`, `TaskGroup`, cancellation, timeouts, async context managers & generators |
-
-Supporting scripts: [`multi_threading.py`](16-Multithreading%20and%20Multiprocessing/multi_threading.py), [`multi_processing.py`](16-Multithreading%20and%20Multiprocessing/multi_processing.py), [`advance_multi_threading.py`](16-Multithreading%20and%20Multiprocessing/advance_multi_threading.py), [`advance_multi_processing.py`](16-Multithreading%20and%20Multiprocessing/advance_multi_processing.py), [`factorial_multi_processing.py`](16-Multithreading%20and%20Multiprocessing/factorial_multi_processing.py), [`webscrapping_multi_threading.py`](16-Multithreading%20and%20Multiprocessing/webscrapping_multi_threading.py)
-
-### Module 17 — Testing & Code Quality (`17-Testing And Code Quality/`)
-| # | Notebook | Key Topics |
-|---|---|---|
-| 17.1 | [17.1-unittest-and-pytest.ipynb](17-Testing%20And%20Code%20Quality/17.1-unittest-and-pytest.ipynb) | `unittest`, `unittest.mock`, `pytest` fixtures, `parametrize`, `tmp_path`, TDD *(pytest optional)* |
-| 17.2 | [17.2-debugging-typing-and-code-quality.ipynb](17-Testing%20And%20Code%20Quality/17.2-debugging-typing-and-code-quality.ipynb) | `pdb`/`breakpoint()`, `traceback`, `doctest`, PEP 8, Ruff, `mypy`, docstrings, CI |
-
-### Module 18 — APIs & Web Ecosystem (`18-APIs And Web Ecosystem/`)
-| # | Notebook | Key Topics |
-|---|---|---|
-| 18.1 | [18.1-requests-json-apis-and-env.ipynb](18-APIs%20And%20Web%20Ecosystem/18.1-requests-json-apis-and-env.ipynb) | HTTP, `requests` sessions/retries/timeouts, JSON APIs, auth, `.env` & secrets |
-| 18.2 | [18.2-beautifulsoup-web-scraping.ipynb](18-APIs%20And%20Web%20Ecosystem/18.2-beautifulsoup-web-scraping.ipynb) | HTML DOM, CSS selectors, `robots.txt` & ethics, `BeautifulSoup`, stdlib `html.parser` |
-| 18.3 | [18.3-fastapi-and-pydantic.ipynb](18-APIs%20And%20Web%20Ecosystem/18.3-fastapi-and-pydantic.ipynb) | Pydantic v2 validation, FastAPI routes, DI (`Depends`), OpenAPI, `TestClient` |
-
-### Assignments (`Assignments/`)
-| Module | Questions | Solutions |
-|---|---|---|
-| Python Basics | [assignment_question.ipynb](Assignments/1-Python-Basics/assignment_question.ipynb) | [assignment_solution.ipynb](Assignments/1-Python-Basics/assignment_solution.ipynb) |
-| Control Flow | [assignments.ipynb](Assignments/2-Control_Flow/assignments.ipynb) | [assignment_solutions.ipynb](Assignments/2-Control_Flow/assignment_solutions.ipynb) |
+### FastAPI Track — Zero to Production (`FastAPI/`)
+Complete 32-module + 10-project FastAPI curriculum taught in pure Python with Swagger UI (`/docs`) and Postman demonstrations — see [`FastAPI/README.md`](FastAPI/README.md).
 
 ### Tiered Capstone Projects (`Projects/`)
 | Level | Notebook | Skills Combined |
@@ -340,7 +360,7 @@ flowchart LR
 
 ## 11. Projects & Practical Applications
 
-Beyond the real-world demonstrations embedded inside **Section F** of every notebook, the repository includes three self-contained, test-verified capstone notebooks in [`Projects/`](Projects/) covering CLI tooling, persistent database applications, and high-throughput asynchronous log analysis — plus runnable Flask (`13-Flask/flask/`) and Streamlit (`14-Streamlit/`) apps.
+Beyond the real-world demonstrations embedded inside **Section F** of every notebook, the repository includes three self-contained, test-verified capstone notebooks in [`Projects/`](Projects/) covering CLI tooling, persistent database applications, and high-throughput asynchronous log analysis — plus runnable Flask (`Flask/flask/`) and Streamlit (`Streamlit/`) apps.
 
 ---
 
@@ -386,4 +406,3 @@ No `LICENSE` file is currently present in this repository. Before redistributing
 ---
 
 *Maintained by Mukunda — Happy Python coding!*
-# Python_Works
